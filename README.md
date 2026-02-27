@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+I am an electrical engineer and embedded software developer in the aerospace field.
+
+I can no longer avoid using github lol.
+
 <!--
 **Jlkent/Jlkent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
